@@ -1,0 +1,143 @@
+:root {
+  /* Colors bg*/
+  --sedan: hsl(31, 77%, 52%);
+  --suvs: hsl(184, 100%, 22%);
+  --luxary: hsl(179, 100%, 13%);
+
+  /* Text */
+  --p-color: hsla(0, 0%, 100%, 0.75);
+  --Gray-100: hsl(0, 0%, 95%); /* Background ,heading and buttons*/
+
+  --w-400: 400;
+  --w-700: 700;
+}
+
+@font-face {
+  font-family: "Big Shoulders";
+  src: url(fonts/Big_Shoulders/BigShoulders-VariableFont_opsz\wght.ttf)
+    format("truetype") /* TTF format */;
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lexend Deca";
+  src: url(fonts/Lexend_Deca/LexendDeca-VariableFont_wght.ttf)
+    format("truetype"); /* TTF format */
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Lexend Deca", sans-serif;
+  background-color: var(--Gray-100);
+  color: var(--p-color);
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+section {
+  padding: 2.5rem;
+  text-align: left;
+  max-width: 310px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+section:first-child {
+  border-radius: 10px 10px 0 0;
+}
+section:last-child {
+  border-radius: 0 0 10px 10px;
+}
+section img {
+  width: 50px;
+  height: 50px;
+}
+section h2 {
+  font-family: "Big Shoulders";
+  font-weight: var(--w-700);
+  font-size: 2.5rem;
+  color: var(--Gray-100);
+  text-transform: uppercase;
+}
+section p {
+  font-weight: var(--w-400);
+}
+section button {
+  font-family: "Lexend Deca";
+  font-weight: var(--w-400);
+  font-size: 15px;
+  background-color: var(--Gray-100);
+  border: none;
+  border-radius: 25px;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  width: 100%;
+  max-width: 150px;
+  height: 3.13rem;
+  transition: all 0.5s;
+  margin-top: 2rem;
+}
+button:hover {
+  border: 2px solid var(--Gray-100);
+}
+.sedans {
+  background-color: var(--sedan);
+}
+.sedans button {
+  color: var(--sedan);
+}
+.sedans button:hover {
+  background-color: var(--sedan);
+  color: var(--Gray-100);
+}
+
+.suvs {
+  background-color: var(--suvs);
+}
+
+.suvs button {
+  color: var(--suvs);
+}
+.suvs button:hover {
+  background-color: var(--suvs);
+  color: var(--Gray-100);
+}
+
+.luxury {
+  background-color: var(--luxary);
+}
+.luxury button {
+  color: var(--luxary);
+}
+.luxury button:hover {
+  background-color: var(--luxary);
+  color: var(--Gray-100);
+}
+
+@media (min-width: 768px) {
+  main {
+    flex-direction: row;
+  }
+  section:first-child {
+    border-radius: 10px 0 0 10px;
+  }
+  section:last-child {
+    border-radius: 0 10px 10px 0;
+  }
+}
